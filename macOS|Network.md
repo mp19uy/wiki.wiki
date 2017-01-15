@@ -1,5 +1,7 @@
 # ComputerName vs. LocalHostName vs. HostName on OS X
-Hostnames on OS X are...complicated. Using scutil is probably the easiest way to get at them, although there are others. It looks like scutil just parses this plist:
+> (taken from this blog: http://ilostmynotes.blogspot.com/2012/03/computername-vs-localhostname-vs.html)  
+
+Hostnames on OS X are...complicated. Using **`scutil`** is probably the easiest way to get at them, although there are others. It looks like scutil just parses this plist:
 
     /Library/Preferences/SystemConfiguration/preferences.plist
 
