@@ -40,4 +40,4 @@ You can’t specify this name during server setup. Server Assistant sets the hos
     - The local hostname
     - The name “localhost”
 
-SCPreferencesPath: ``/System/System/HostName`
+SCPreferencesPath: `/System/System/HostName`
