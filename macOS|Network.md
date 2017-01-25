@@ -1,3 +1,7 @@
+# Firewall
+* Litlle Snitch: https://www.obdev.at/products/littlesnitch/index.html
+* Hands Off: https://www.oneperiodic.com/products/handsoff/
+
 # ComputerName vs. LocalHostName vs. HostName on OS X
 > (taken from this blog: http://ilostmynotes.blogspot.com/2012/03/computername-vs-localhostname-vs.html)  
 
