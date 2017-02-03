@@ -14,3 +14,9 @@ http://superuser.com/a/149740
 
 1 -> http://stackoverflow.com/a/15293565/1710845  
 2 -> http://superuser.com/a/1114839/175518
+
+
+## Centos 7
+
+### Change timezone
+http://unix.stackexchange.com/a/213114
