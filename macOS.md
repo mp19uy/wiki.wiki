@@ -8,3 +8,5 @@ MacOS's configurations and customization.
 # Apps
 h t t p : / / mac - torrent - download . net /
 ***
+## Deluge
+Magnet Links: https://github.com/Lord-Kamina/Deluge-Magnet-Handler
