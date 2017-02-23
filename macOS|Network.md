@@ -11,11 +11,6 @@ Hostnames on OS X are...complicated. Using **`scutil`** is probably the easiest 
 
 > Note: If you want to get/set these values without shelling out to scutil, check out `SCPreferencesPathGetValue` and `SCPreferencesPathSetValue` part of the [SystemConfiguration Framework](https://developer.apple.com/reference/systemconfiguration) called from python like [this](https://code.google.com/p/pymacadmin/source/browse/lib/PyMacAdmin/SCUtilities/SCPreferences.py).
 
-# Remote Desktop (MAC -> Ubuntu)
-http://www.makeuseof.com/tag/ubuntu-remote-desktop-builtin-vnc-compatible-dead-easy/
-Usando Screen Sharing
-http://interwebworld.co.uk/2014/11/23/fix-screen-sharing-mac-os-x-ubuntu/
-
 ## ComputerName
 This is the computer name visible in the GUI in Preferences | Sharing | Computer Name and the scutil manpage describes it as **'The user-friendly name for the system.'**
 
@@ -52,3 +47,9 @@ You can’t specify this name during server setup. Server Assistant sets the hos
     - The name “localhost”
 
 SCPreferencesPath: `/System/System/HostName`
+
+
+# Remote Desktop (MAC -> Ubuntu)
+http://www.makeuseof.com/tag/ubuntu-remote-desktop-builtin-vnc-compatible-dead-easy/
+Usando Screen Sharing
+http://interwebworld.co.uk/2014/11/23/fix-screen-sharing-mac-os-x-ubuntu/
