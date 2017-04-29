@@ -20,3 +20,13 @@ http://superuser.com/a/149740
 
 ### Change timezone
 http://unix.stackexchange.com/a/213114
+
+
+## Open WRT
+### Add SWAP
+    
+    opkg update
+    opkg install block-mount
+    dd if=/dev/zero of=/swapfile count=10000 bs=1k
+    mkswap /swapfile
+    swapon /swapfile
